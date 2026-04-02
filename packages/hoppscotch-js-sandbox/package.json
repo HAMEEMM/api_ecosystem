@@ -55,7 +55,7 @@
     "@types/lodash-es": "4.17.12",
     "fp-ts": "2.16.9",
     "lodash": "4.17.21",
-    "lodash-es": "4.17.21"
+    "lodash-es": "4.18.1"
   },
   "devDependencies": {
     "@digitak/esrun": "3.2.26",
